@@ -1,1 +1,2 @@
-// Публичный API страницы. Здесь будет экспорт ForgotPasswordPage для маршрутизации.
+// Публичный API страницы ForgotPasswordPage.
+export { ForgotPasswordPage } from './ui/ForgotPasswordPage';

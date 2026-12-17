@@ -1,1 +1,2 @@
-// Публичный API страницы. Здесь будет экспорт RegistrationPage для маршрутизации.
+// Публичный API страницы RegistrationPage.
+export { RegistrationPage } from './ui/RegistrationPage';

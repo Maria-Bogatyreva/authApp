@@ -1,1 +1,2 @@
-// Публичный API страницы. Здесь будет экспорт LoginPage для маршрутизации.
+// Публичный API страницы LoginPage.
+export { LoginPage } from './ui/LoginPage';
